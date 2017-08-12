@@ -1,4 +1,7 @@
 ## Identifying Shifts in Purifying Selection (SPurS)
-### What is a shift in purifying selection?
 
-### How do you calculate SPurS?
+### SPurS Summary
+
+#### What is a SPurS site?
+
+#### How do you calculate SPurS?
